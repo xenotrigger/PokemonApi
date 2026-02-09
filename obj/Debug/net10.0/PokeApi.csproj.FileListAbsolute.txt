@@ -1,0 +1,15 @@
+C:\Users\ndsto\Documents\Projects\PokeApi\bin\Debug\net10.0\PokeApi.exe
+C:\Users\ndsto\Documents\Projects\PokeApi\bin\Debug\net10.0\PokeApi.deps.json
+C:\Users\ndsto\Documents\Projects\PokeApi\bin\Debug\net10.0\PokeApi.runtimeconfig.json
+C:\Users\ndsto\Documents\Projects\PokeApi\bin\Debug\net10.0\PokeApi.dll
+C:\Users\ndsto\Documents\Projects\PokeApi\bin\Debug\net10.0\PokeApi.pdb
+C:\Users\ndsto\Documents\Projects\PokeApi\obj\Debug\net10.0\PokeApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ndsto\Documents\Projects\PokeApi\obj\Debug\net10.0\PokeApi.AssemblyInfoInputs.cache
+C:\Users\ndsto\Documents\Projects\PokeApi\obj\Debug\net10.0\PokeApi.AssemblyInfo.cs
+C:\Users\ndsto\Documents\Projects\PokeApi\obj\Debug\net10.0\PokeApi.csproj.CoreCompileInputs.cache
+C:\Users\ndsto\Documents\Projects\PokeApi\obj\Debug\net10.0\PokeApi.sourcelink.json
+C:\Users\ndsto\Documents\Projects\PokeApi\obj\Debug\net10.0\PokeApi.dll
+C:\Users\ndsto\Documents\Projects\PokeApi\obj\Debug\net10.0\refint\PokeApi.dll
+C:\Users\ndsto\Documents\Projects\PokeApi\obj\Debug\net10.0\PokeApi.pdb
+C:\Users\ndsto\Documents\Projects\PokeApi\obj\Debug\net10.0\PokeApi.genruntimeconfig.cache
+C:\Users\ndsto\Documents\Projects\PokeApi\obj\Debug\net10.0\ref\PokeApi.dll
